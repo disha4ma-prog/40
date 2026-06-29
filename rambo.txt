@@ -1,0 +1,54 @@
+<style>
+.social-icons{
+    text-align:center;
+    margin:15px 0;
+}
+.social-icons a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:60px;
+    height:60px;
+    margin:6px;
+    border-radius:50%;
+    color:#fff;
+    text-decoration:none;
+    font-size:28px;
+    transition:0.3s ease;
+    box-shadow:0 4px 10px rgba(0,0,0,.25);
+}
+.social-icons a:hover{
+    transform:translateY(-5px) scale(1.08);
+    box-shadow:0 8px 18px rgba(0,0,0,.35);
+}
+
+.facebook{background:#1877F2;}
+.instagram{
+    background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF,#515BD4);
+}
+.whatsapp{background:#25D366;}
+.rss{background:#FF6600;}
+</style>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<div class="social-icons">
+
+<a class="facebook" href="https://facebook.com/YourPage" target="_blank" title="Facebook">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a class="instagram" href="https://instagram.com/YourUsername" target="_blank" title="Instagram">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a class="whatsapp" href="https://wa.me/94770000000" target="_blank" title="WhatsApp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a class="rss" href="/feeds/posts/default" target="_blank" title="RSS Feed">
+<i class="fas fa-rss"></i>
+</a>
+
+</div>
